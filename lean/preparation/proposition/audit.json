@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "No nonzero pair of side indices begins below degree two. At the zero pair the reciprocal of one plus the variable gives negative one.",
+      "clause": "even-negative-linear",
+      "conclusion": "The linear coefficient is negative one.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Both independent side signs with a negative tower in the even-center family.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ed952bfac82b9c7ad8224d3f00b5765dc90fe1bc70a3618bee2d3b247695baf2",
+  "repository": "lean4human/L4H-20270101-111616-6A0C-TripodEvenNegativeTowerLinearCoeff",
+  "reviewer_operation": "site-review-ZjcCgixraVCJOnL9VXQLnHRcY9iCyeg9KzyQOQ63Sew",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns both independent side signs with a negative tower in the even-center family. The linear coefficient is negative one. No nonzero pair of side indices begins below degree two. At the zero pair the reciprocal of one plus the variable gives negative one. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "da36e11afce2048228853c2f33a97bf11ae54cc92270e0fb16a141873274b541",
+  "target_id": "proposition"
+}

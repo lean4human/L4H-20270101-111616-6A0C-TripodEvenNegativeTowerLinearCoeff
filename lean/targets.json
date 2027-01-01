@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-6A0C-TripodEvenNegativeTowerLinearCoeff",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6595b75658c5de50b9c428394959f4c64c212cc991c9ff1414376a88546b847a",
+      "source": {
+        "revision": "43b90fdfb78180288dc2b3791560e9fd80f66557",
+        "path": "README.md",
+        "sha256": "da36e11afce2048228853c2f33a97bf11ae54cc92270e0fb16a141873274b541",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, Theorem 3.4, linear coefficient",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all $a,b\\in\\{1,-1\\}$, the coefficient of $q$ in $E_{a,b,-1}(q)$ equals minus one.",
+          "title": "The linear coefficient for an even-center negative tower",
+          "value": "Verify the full formula or coefficient assertion supplied by the authors for this signed family."
+        },
+        "zh": {
+          "statement": "对所有 $a,b\\in\\{1,-1\\}$，$E_{a,b,-1}(q)$ 的一次系数等于负一。",
+          "title": "偶中心负号塔的一次系数",
+          "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
+        }
+      }
+    }
+  }
 }
